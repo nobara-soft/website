@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kipu — CRM a medida — NobaraSoftware</title>
+  <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:400,600" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>   
+    .post { max-width: 900px; margin: 0 auto; font-size: 16px; line-height: 1.6; }
+    .post .title-row { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .post .title-row .button { margin:0; }
+    .post-gallery { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 4%; }
+    .post-gallery figure { margin:0 0 18px 0; width:48%; }
+    .post-gallery img { cursor: zoom-in; border-radius:6px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); width:100%; height:auto; }
+    .post-gallery figcaption { font-size: 13px; color:#6b6f76; margin-top:8px; }
+
+    /* Hero */
+    .hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .hero-copy { flex: 1 1 300px; min-width: 280px; }
+    .hero-figure { flex: 1 1 300px; min-width: 280px; text-align:center; }
+
+    /* Footer */
+    .site-footer-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; text-align:center; }
+    .footer-brand, .footer-copyright { flex: 1 1 100%; }
+
+    /* Image modal */
+    .image-modal { position:fixed; inset:0; display:none; align-items:center; justify-content:center; z-index:2000; }
+    .image-modal.open { display:flex; }
+    .image-modal-backdrop { position:absolute; inset:0; background:rgba(15,19,24,0.7); }
+    .image-modal-content { position:relative; max-width:92vw; max-height:92vh; margin:auto; z-index:2001; display:flex; flex-direction:column; align-items:center; }
+    .image-modal-content img { max-width:100%; max-height:80vh; border-radius:8px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+    .image-modal-caption { margin-top:10px; color:#cfd6df; font-size:14px; text-align:center; }
+    .image-modal-close { position:absolute; top:-10px; right:-10px; background:#fff; border-radius:50%; width:36px; height:36px; border:0; box-shadow:0 6px 18px rgba(0,0,0,0.2); cursor:pointer; }
+
+    @media (max-width: 800px){
+      .hero-inner { flex-direction: column; text-align: center; }
+      .hero-copy { order: 1; }
+      .hero-figure { order: 2; }
+    }
+
+    @media (max-width:600px){
+      .post { padding:0 18px; }
+      .post .title-row { flex-direction:column; align-items:flex-start; }
+      .post-gallery { flex-direction: column; gap: 18px; }
+      .post-gallery figure { width:100%; margin:0; }
+      .site-footer-inner { flex-direction: column; align-items:center; text-align:center; }
+    }
+  </style>
+</head>
+<body class="is-boxed has-animations">
+  <div class="body-wrap">
+    <header class="site-header">
+      <div class="container">
+        <div class="site-header-inner">
+          <div class="brand header-brand">
+            <img src="images/nobara-logo.png" alt="NobaraSoftware Logo" style="height:32px; vertical-align:middle; margin-right:8px;">
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-inner">
+            <div class="hero-copy">
+              <h1 class="hero-title mt-0">CRM a la medida</h1>
+              <p class="hero-paragraph">Plataforma personalizada de gestión de clientes y ventas diseñada para organizaciones con múltiples áreas geográficas. Kipu centraliza la información de clientes, automatiza seguimientos comerciales y facilita la fidelización mediante flujos de trabajo adaptados a cada región.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-inner">
+            <article class="post">
+              <div class="title-row">
+                <h2>Descripción del proyecto</h2>
+                <a class="button button-primary" href="/">Volver al inicio</a>
+              </div>
+              <p>Este CRM a la medida fue desarrollado para una empresa con operaciones distribuidas en múltiples sedes regionales. El objetivo era proporcionar una visión unificada de la relación con clientes, permitir el seguimiento granular de oportunidades de venta y ofrecer herramientas de fidelización que se adaptaran a las particularidades de cada zona.</p>
+
+              <h3>Alcance y módulos</h3>
+              <ul>
+                <li>Gestión de clientes y contactos con historial completo de interacciones.</li>
+                <li>Pipeline de ventas por región con indicadores y seguimiento de etapas.</li>
+                <li>Notificaciones y tareas automáticas para equipos comerciales.</li>
+                <li>Informes y dashboards centralizados con filtros geográficos.</li>
+              </ul>
+
+              <h3>Imágenes</h3>
+              <p>Capturas reales del sistema (haz clic para ampliar):</p>
+              <div class="post-gallery">
+                <figure>
+                  <img src="images/kipu_home.png" alt="Panel principal: visión global de clientes y métricas.">
+                  <figcaption>Panel principal: visión global de clientes y métricas.</figcaption>
+                </figure>
+                <figure>
+                  <img src="images/seguimiento_venta.png" alt="Detalle de seguimiento de una oportunidad de venta.">
+                  <figcaption>Detalle de seguimiento de una oportunidad de venta.</figcaption>
+                </figure>
+              </div>
+
+              <h3>Resultados</h3>
+              <p>Con Kipu el cliente logró una mejora significativa en el control de pipeline, reducción en tiempos de respuesta y mayor visibilidad entre áreas. Los dashboards centralizados permitieron priorizar oportunidades con mayor probabilidad de cierre y mejorar la coordinación entre sedes.</p>
+
+              <h3>Consideraciones técnicas</h3>
+              <p>Arquitectura modular, API REST para integración con sistemas legacy, y despliegue en infraestructura cloud con replicación regional. Seguridad basada en roles y auditoría completa de eventos.</p>
+
+              <p><a class="button button-primary" href="/">Volver al inicio</a></p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="site-footer-inner">
+          <div class="brand footer-brand">
+            <img src="images/nobara-logo.png" alt="NobaraSoftware Logo" style="height:32px; vertical-align:middle; margin-right:8px;">
+          </div>
+          <div class="footer-copyright">&copy; 2025 NobaraSoftware</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+  <script src="js/main.min.js"></script>
+  <script>
+    (function(){
+      const modal = document.createElement('div')
+      modal.innerHTML = `
+        <div class="image-modal" id="image-modal">
+          <div class="image-modal-backdrop" data-action="close"></div>
+          <div class="image-modal-content">
+            <button class="image-modal-close" aria-label="Cerrar">×</button>
+            <img src="" alt="">
+            <div class="image-modal-caption"></div>
+          </div>
+        </div>`;
+      document.body.appendChild(modal)
+      const modalEl = document.getElementById('image-modal')
+      const modalImg = modalEl.querySelector('img')
+      const modalCaption = modalEl.querySelector('.image-modal-caption')
+      const closeBtn = modalEl.querySelector('.image-modal-close')
+
+      const galleryImages = Array.from(document.querySelectorAll('.post-gallery img'))
+      let currentIndex = -1
+
+      function openAt(index){
+        const img = galleryImages[index]
+        if(!img) return
+        modalImg.src = img.src
+        modalImg.alt = img.alt || ''
+        modalCaption.textContent = img.alt || ''
+        modalEl.classList.add('open')
+        currentIndex = index
+        closeBtn.focus()
+      }
+
+      function closeModal(){
+        modalEl.classList.remove('open')
+        modalImg.src = ''
+        currentIndex = -1
+      }
+
+      galleryImages.forEach((img, i) => {
+        img.addEventListener('click', () => openAt(i))
+        img.addEventListener('keydown', (e) => { 
+          if(e.key === 'Enter' || e.key === ' ') { 
+            e.preventDefault(); 
+            openAt(i) 
+          } 
+        })
+        img.setAttribute('tabindex', '0')
+      })
+
+      closeBtn.addEventListener('click', closeModal)
+      modalEl.querySelector('[data-action="close"]').addEventListener('click', closeModal)
+      document.addEventListener('keydown', (e) => {
+        if(!modalEl.classList.contains('open')) return
+        if(e.key === 'Escape') closeModal()
+        if(e.key === 'ArrowRight') openAt(Math.min(galleryImages.length -1, currentIndex + 1))
+        if(e.key === 'ArrowLeft') openAt(Math.max(0, currentIndex - 1))
+      })
+    })()
+  </script>
+</body>
+</html>

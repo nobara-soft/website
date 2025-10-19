@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NobaraSoftware - Soluciones Tecnológicas</title>
+    <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:400,600" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+        <style>
+            /* Portfolio card styles */
+            .portfolio-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:24px; align-items:start; }
+            .portfolio-card { background:#0d1114; border-radius:10px; overflow:hidden; box-shadow:0 8px 30px rgba(2,6,23,0.5); transition:transform .18s ease, box-shadow .18s ease; }
+            .portfolio-card:hover{ transform:translateY(-6px); box-shadow:0 18px 40px rgba(2,6,23,0.6); }
+            .portfolio-card img{ width:100%; height:200px; object-fit:cover; display:block }
+            .portfolio-card-body{ padding:18px }
+            .portfolio-title{ margin:0 0 8px 0; font-size:18px; color:#FFFFFF }
+            .badges{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px }
+            .badge{ background:#121416; color:#cbd6e6; padding:6px 10px; border-radius:999px; font-size:12px; border:1px solid rgba(255,255,255,0.04) }
+            .portfolio-cta{ display:flex; justify-content:flex-end }
+            @media (max-width:900px){ .portfolio-grid{ grid-template-columns:1fr } .portfolio-card img{ height:180px }}
+        </style>
+        <link rel="icon" href="data:image/svg+xml,
+            <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+            <text y='0.9em' font-size='90'>💻</text>
+            </svg>">
+	<script src="https://unpkg.com/animejs@3.0.1/lib/anime.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+</head>
+<body class="is-boxed has-animations">
+    <div class="body-wrap">
+        <header class="site-header">
+            <div class="container">
+                <div class="site-header-inner">
+                    <div class="brand header-brand">
+                        <h1 class="m-0">
+							<a href="#" style="color: #0d84f5; text-decoration: none; font-weight: bold; font-size: 24px;">
+								<img src="images/nobara-logo.png" alt="NobaraSoftware Logo" style="height:32px; vertical-align:middle; margin-right:8px;">
+                            </a>
+                        </h1>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container">
+                    <div class="hero-inner">
+						<div class="hero-copy">
+	                        <h1 class="hero-title mt-0">Soluciones Tecnológicas Innovadoras</h1>
+	                        <p class="hero-paragraph">Expertos en desarrollo web, automatizaciones e inteligencia artificial. Transformamos tus ideas en soluciones tecnológicas de vanguardia.</p>
+                            <div class="hero-cta">
+                                <!--<a class="button button-primary" href="#contact">Contáctanos</a>-->
+                                <a class="button button-primary js-scroll-portfolio" href="#portfolio">Ver Portfolio</a>
+                            </div> 
+						</div>
+						<div class="hero-figure anime-element">
+							<svg class="placeholder" width="528" height="396" viewBox="0 0 528 396">
+								<rect width="528" height="396" style="fill:transparent;" />
+							</svg>
+							<div class="hero-figure-box hero-figure-box-01" data-rotation="45deg"></div>
+							<div class="hero-figure-box hero-figure-box-02" data-rotation="-45deg"></div>
+							<div class="hero-figure-box hero-figure-box-03" data-rotation="0deg"></div>
+							<div class="hero-figure-box hero-figure-box-04" data-rotation="-135deg"></div>
+							<div class="hero-figure-box hero-figure-box-05"></div>
+							<div class="hero-figure-box hero-figure-box-06"></div>
+							<div class="hero-figure-box hero-figure-box-07"></div>
+							<div class="hero-figure-box hero-figure-box-08" data-rotation="-22deg"></div>
+							<div class="hero-figure-box hero-figure-box-09" data-rotation="-52deg"></div>
+							<div class="hero-figure-box hero-figure-box-10" data-rotation="-50deg"></div>
+						</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features section">
+                <div class="container">
+                    <div class="features-inner section-inner has-bottom-divider">
+                        <div class="features-wrap">
+                            <div class="feature text-center is-revealing">
+                                <div class="feature-inner">
+                                    <div class="feature-icon">
+                                        <i class="fa-solid fa-code fa-2x" style="color: #0d84f5;"></i>
+                                    </div>
+                                    <h4 class="feature-title mt-24">Desarrollo Web</h4>
+                                    <p class="text-sm mb-0">Creamos aplicaciones web modernas y responsivas utilizando las últimas tecnologías. Desde sitios corporativos hasta aplicaciones web complejas.</p>
+                                </div>
+                            </div>
+                            <div class="feature text-center is-revealing">
+                                <div class="feature-inner">
+                                    <div class="feature-icon">
+                                        <i class="fa-solid fa-gear fa-2x" style="color: #0d84f5;"></i>
+                                    </div>
+                                    <h4 class="feature-title mt-24">Automatización</h4>
+                                    <p class="text-sm mb-0">Optimizamos tus procesos con soluciones de automatización code y no-code. Expertos en n8n para crear flujos de trabajo eficientes y personalizados.</p>
+                                </div>
+                            </div>
+                            <div class="feature text-center is-revealing">
+                                <div class="feature-inner">
+                                    <div class="feature-icon">
+                                        <i class="fa-solid fa-brain fa-2x" style="color: #0d84f5;"></i>
+                                    </div>
+                                    <h4 class="feature-title mt-24">Inteligencia Artificial</h4>
+                                    <p class="text-sm mb-0">Implementamos soluciones de IA generativa para potenciar tu negocio. Desde chatbots inteligentes hasta generación de contenido multimedia </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+                        <section class="section" id="portfolio">
+                                <div class="container">
+                                        <div class="section-inner has-bottom-divider">
+                                                <h2 class="section-title mt-0 text-center" style="margin-bottom: 64px !important;">Proyectos Destacados</h2>
+                                                <div class="features-wrap">
+                                                    <div class="portfolio-grid">
+                                                        <article class="portfolio-card is-revealing">
+                                                            <img src="images/kipu_home.png" alt="panel principal">
+                                                            <div class="portfolio-card-body">
+                                                                <h3 class="portfolio-title">CRM a la medida</h3>
+                                                                <div class="badges">
+                                                                    <span class="badge">CRM</span>
+                                                                    <span class="badge">Ventas</span>
+                                                                    <span class="badge">Analítica</span>
+                                                                </div>
+                                                                <p class="text-sm mb-12">CRM personalizado para seguimiento de ventas y fidelización en empresas con presencia geográfica extendida. Pipeline regional y dashboards centralizados.</p>
+                                                                <div class="portfolio-cta"><a class="button button-primary" href="kipu.html">Ver proyecto</a></div>
+                                                            </div>
+                                                        </article>
+
+                                                        <article class="portfolio-card is-revealing">
+                                                            <img src="images/chatbot_home.png" alt="Chatbot - interfaz">
+                                                            <div class="portfolio-card-body">
+                                                                <h3 class="portfolio-title">Chatbot Médico — RAG</h3>
+                                                                <div class="badges">
+                                                                    <span class="badge">IA</span>
+                                                                    <span class="badge">RAG</span>
+                                                                    <span class="badge">Sector salud</span>
+                                                                </div>
+                                                                <p class="text-sm mb-12">Asistente conversacional alimentado por una base de conocimiento médica curada. Recuperación por vector y generación contextual para respuestas trazables.</p>
+                                                                <div class="portfolio-cta"><a class="button button-primary" href="chatbot.html">Ver proyecto</a></div>
+                                                            </div>
+                                                        </article>
+                                                    </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+
+            <section class="cta section" id="contact">
+				<div class="container">
+					<div class="cta-inner section-inner">
+						<h3 class="section-title mt-0">¿Listo para transformar tu negocio?</h3>
+                            <div class="cta-cta">
+                            	<a class="button button-primary button-wide-mobile" href="https://wa.me/573136083938" target="_blank" rel="noopener noreferrer">
+                                    <i class="fa-brands fa-whatsapp" style="margin-right:8px; vertical-align:middle; color: #ffffff;"></i>
+                                    <span>Contáctanos</span>
+                                </a>
+                        	</div>
+					</div>
+				</div>
+			</section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="site-footer-inner" style="display: flex; align-items: center; justify-content: space-between;">
+                    <div class="brand footer-brand">
+						<a href="#" style="color: #0d84f5; text-decoration: none; font-weight: bold; font-size: 24px;">
+							<img src="images/nobara-logo.png" alt="NobaraSoftware Logo" style="height:32px; vertical-align:middle; margin-right:8px;">
+						</a>
+                    </div>
+                    <div>&copy; 2025 NobaraSoftware, todos los derechos reservados</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.min.js"></script>
+</body>
+</html>
